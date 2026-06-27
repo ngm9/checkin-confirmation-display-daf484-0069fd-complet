@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinic Patient Check-In</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header class="page-header">
+        <h1>Patient Check-In</h1>
+        <p class="subtitle">Front Desk — Greenfield Family Clinic</p>
+      </header>
+
+      <main class="checkin-card">
+        <div class="form-group">
+          <label for="patient-name">Patient Name</label>
+          <input
+            type="text"
+            id="patient-name"
+            placeholder="Enter full name"
+          />
+        </div>
+
+        <button id="checkin-btn">Check In</button>
+
+        <div id="msg"></div>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
